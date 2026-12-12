@@ -1,0 +1,17 @@
+{
+  "id": "zen-arc-search-pills",
+  "name": "Arc Search Pills",
+  "description": "Arc-style keyword + Tab site search with brand-coloured pills. Type yt, press Tab, search YouTube.",
+  "homepage": "https://github.com/aranyakhurana/zen-arc-search-pills",
+  "author": "aranyakhurana",
+  "version": "1.0.0",
+  "tags": ["urlbar", "search", "arc"],
+  "scripts": {
+    "arc-search-pills.uc.js": {
+      "include": ["chrome://browser/content/browser.xhtml"]
+    }
+  },
+  "style": {
+    "chrome": "chrome.css"
+  }
+}

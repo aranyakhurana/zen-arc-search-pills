@@ -1,0 +1,9 @@
+/* Arc Search Pills: pill styling. Colours live in arc-search-pills.uc.js. */
+#urlbar[arc-engine] #urlbar-search-mode-indicator {
+  background-color: var(--arc-pill) !important;
+  color: #fff !important;
+  border-radius: 999px !important;
+  corner-shape: round !important; /* Zen squircles everything; keep a true pill */
+  font-weight: 500 !important;
+}
+#urlbar[arc-engine] #urlbar-search-mode-indicator-close { fill: #fff !important; }
