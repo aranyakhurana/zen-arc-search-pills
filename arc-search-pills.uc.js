@@ -54,7 +54,7 @@
     // Music and gear
     { key: "rev",   engine: "Reverb",            color: "#F26722", url: "https://reverb.com/marketplace?query=%s" },
     { key: "tho",   engine: "Thomann",           color: "#2B64B4", url: "https://www.thomann.de/intl/search_dir.html?sw=%s" },
-    { key: "lm",    engine: "Long & McQuade",    color: "#C8102E", url: "https://www.long-mcquade.com/search/?q=%s" },
+    { key: "lm",    engine: "Long & McQuade",    color: "#C8102E", url: "https://www.long-mcquade.com/?page=search&SearchGuardContext=header_submit&SearchJs=1&SearchElapsedMs=1500&SearchTxt=%s" },
     { key: "sw",    engine: "Sweetwater",        color: "#00539B", url: "https://www.sweetwater.com/store/search.php?s=%s" },
     { key: "bc",    engine: "Bandcamp",          color: "#1DA0C3", url: "https://bandcamp.com/search?q=%s" },
     { key: "dis",   engine: "Discogs",           color: "#333333", url: "https://www.discogs.com/search/?q=%s" },
